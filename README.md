@@ -1,3 +1,4 @@
+# Week 11 edits 
 # Task Manager API
 
 A RESTful API for managing tasks and users, built with Node.js and Express. Supports user registration, JWT-based authentication (including Google OAuth), full task CRUD with bulk operations, and a role-protected analytics dashboard.
